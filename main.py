@@ -1,9 +1,13 @@
-# Convert input into binary
+# Convert text (letters and numbers) to binary
 
-text = input("Enter text or number: ")
+text = input("Enter letters or numbers: ")
 
-print("Binary values:")
+binary_result = []
 
 for char in text:
-    binary = format(ord(char), '08b')
-    print(f"{char} -> {binary}")
+    # Convert each character to ASCII value, then to binary
+    binary_value = format(ord(char), '08b')
+    binary_result.append(binary_value)
+
+print("Binary values:")
+print(' '.join(binary_result))
